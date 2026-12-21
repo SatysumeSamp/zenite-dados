@@ -1,0 +1,8 @@
+# Zênite - manifesto de atualização (gerado por tools/gerar_atualizacao.py; assinado: não edite à mão)
+formato=1
+apk_minimo=14
+apk_atual=14
+base_build=9
+base_arquivo=mundo-9.zpk
+base_tamanho=43610708
+base_sha256=179369bb058a1899acab2d8f1364f2cf7c7136557f4a372f629a20daf0ffc1c8
