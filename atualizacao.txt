@@ -1,14 +1,14 @@
 # Zênite - manifesto de atualização (gerado por tools/gerar_atualizacao.py; assinado: não edite à mão)
 formato=1
-apk_minimo=25
-apk_atual=26
-notas=Personagem novo realista com animações (andar, correr, agachar, pular, nadar), HUD novo e configurações com editor de HUD. Precisa do APK 0.13 ou mais novo.
+apk_minimo=29
+apk_atual=29
+notas=Personagem feminina, camisa (/camisa), troca de personagem (/personagem 1 ou 2), socos que encostam de verdade e andar de lado na luta. Precisa do APK 0.13.4 ou mais novo.
 base_build=9
 base_arquivo=mundo-9.zpk
 base_tamanho=43610708
 base_sha256=179369bb058a1899acab2d8f1364f2cf7c7136557f4a372f629a20daf0ffc1c8
-patch_build=16
+patch_build=17
 patch_base=9
-patch_arquivo=mundo-9-16.zpk
-patch_tamanho=94249251
-patch_sha256=782bc5118a8dcd97c6a48251553b30e360f3b8d2b3d3ca27059abb62e685db91
+patch_arquivo=mundo-9-17.zpk
+patch_tamanho=99322220
+patch_sha256=df1828e4947de06f2e177db6ef6b5e88be24dbc4e372758972e8db37e4b2b724
