@@ -1,14 +1,14 @@
 # Zênite - manifesto de atualização (gerado por tools/gerar_atualizacao.py; assinado: não edite à mão)
 formato=1
-apk_minimo=14
-apk_atual=14
-notas=Cidade carioca nova: avenidas com calçadão, ciclovia e palmeiras, prédios e sobrados com lojas, favelas só nos morros, postes/semáforos/placas novos e mais leves (mais FPS), poleiros dos passarinhos
+apk_minimo=25
+apk_atual=26
+notas=Personagem novo realista com animações (andar, correr, agachar, pular, nadar), HUD novo e configurações com editor de HUD. Precisa do APK 0.13 ou mais novo.
 base_build=9
 base_arquivo=mundo-9.zpk
 base_tamanho=43610708
 base_sha256=179369bb058a1899acab2d8f1364f2cf7c7136557f4a372f629a20daf0ffc1c8
-patch_build=15
+patch_build=16
 patch_base=9
-patch_arquivo=mundo-9-15.zpk
-patch_tamanho=92611092
-patch_sha256=3939b534d4dd9b46ada78dba0c97f41578472907e033ca34437458dae97e6722
+patch_arquivo=mundo-9-16.zpk
+patch_tamanho=94249251
+patch_sha256=782bc5118a8dcd97c6a48251553b30e360f3b8d2b3d3ca27059abb62e685db91
