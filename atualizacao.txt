@@ -1,14 +1,14 @@
 # Zênite - manifesto de atualização (gerado por tools/gerar_atualizacao.py; assinado: não edite à mão)
 formato=1
 apk_minimo=29
-apk_atual=40
-notas=Personagem feminina nova (1,68 m, rosto mais feminino, roupas próprias) e olhos e boca novos no masculino. Para vestir a feminina, use o APK 0.19.0.
+apk_atual=62
+notas=Prefeitura nova por dentro: atendimento, identificação com atendente, gabinete, administração
 base_build=9
 base_arquivo=mundo-9.zpk
 base_tamanho=43610708
 base_sha256=179369bb058a1899acab2d8f1364f2cf7c7136557f4a372f629a20daf0ffc1c8
-patch_build=18
+patch_build=19
 patch_base=9
-patch_arquivo=mundo-9-18.zpk
-patch_tamanho=99334134
-patch_sha256=518fb571035dd3f22743ff381db32857a07a3c8f1c8b157a16b186a6c74f519e
+patch_arquivo=mundo-9-19.zpk
+patch_tamanho=100638975
+patch_sha256=0cf2a9429aac0fe6338f239db743f342ede7587fd2e6b24508c900bb9a934ae2
