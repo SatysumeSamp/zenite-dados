@@ -1,14 +1,14 @@
 # Zênite - manifesto de atualização (gerado por tools/gerar_atualizacao.py; assinado: não edite à mão)
 formato=1
 apk_minimo=29
-apk_atual=62
-notas=Prefeitura nova por dentro: atendimento, identificação com atendente, gabinete, administração
+apk_atual=63
+notas=Prefeitura: correções (portas, banheiros, quadro, luz da foto, sala de reuniões)
 base_build=9
 base_arquivo=mundo-9.zpk
 base_tamanho=43610708
 base_sha256=179369bb058a1899acab2d8f1364f2cf7c7136557f4a372f629a20daf0ffc1c8
-patch_build=19
+patch_build=20
 patch_base=9
-patch_arquivo=mundo-9-19.zpk
-patch_tamanho=100638975
-patch_sha256=0cf2a9429aac0fe6338f239db743f342ede7587fd2e6b24508c900bb9a934ae2
+patch_arquivo=mundo-9-20.zpk
+patch_tamanho=100636676
+patch_sha256=7c8102cb97e29ae5e811cac68f0ba948cc91a4a6af3bd15520e770eea35e2260
