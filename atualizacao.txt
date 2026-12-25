@@ -1,14 +1,14 @@
 # Zênite - manifesto de atualização (gerado por tools/gerar_atualizacao.py; assinado: não edite à mão)
 formato=1
 apk_minimo=29
-apk_atual=63
-notas=Prefeitura: correções (portas, banheiros, quadro, luz da foto, sala de reuniões)
+apk_atual=64
+notas=Banco Zênite por dentro (agência, autoatendimento, caixas, gerência, cofre), caixas eletrônicos na cidade, placas de 60 e lombadas
 base_build=9
 base_arquivo=mundo-9.zpk
 base_tamanho=43610708
 base_sha256=179369bb058a1899acab2d8f1364f2cf7c7136557f4a372f629a20daf0ffc1c8
-patch_build=20
+patch_build=21
 patch_base=9
-patch_arquivo=mundo-9-20.zpk
-patch_tamanho=100636676
-patch_sha256=7c8102cb97e29ae5e811cac68f0ba948cc91a4a6af3bd15520e770eea35e2260
+patch_arquivo=mundo-9-21.zpk
+patch_tamanho=101957920
+patch_sha256=f033e7319ee3718573b58008d11f95547f6fc817f7e4a550b35ee547a41b3e59
